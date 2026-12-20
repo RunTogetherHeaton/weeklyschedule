@@ -230,6 +230,16 @@
  },
 
  {
+    "id": "ChristmasLights2026",
+    "name": "Chasing Christmas Lights 2026",
+    "distance": 6.37,
+    "category": "winter",
+    "gpx": "./gpx/Chasing Christmas Lights 2026.gpx",
+    "strava": "https://www.strava.com/routes/3569766796244311324",
+    "description": "Exit right from the car park, then left up Rectory Lane. At the end, turn left up Poppythorn Lane and then left onto Nursery Road. Take the third left onto Willow Road and then the second left down Highfield Road. Run between Croma and Farmfoods towards the Prestwich Christmas Tree, where we will stop for a group photo. \nCross over Bury New Road and head down Clifton Road, continuing onto Gardner Road. Turn right onto Mellor Street, then left onto Clough Court. Return to Gardner Road, turn right and immediately left down the cobbled cut-through onto Mountside Crescent. Turn left onto Clough Drive, right onto Church Drive, then left back up to Bury New Road. \nTurn right down Bury New Road to Butterstile. Head up towards Prestwich Hills for a quick lap to take in the Christmas lights, then return down Butterstile and follow Bury New Road back to the park."
+ },
+
+ {
     "id": 101,
     "name": "Jo's Hill Sprints (1 bin, 2 bin, 3 bin, floor!)",
     "category": "drill",
